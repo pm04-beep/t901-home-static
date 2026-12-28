@@ -2256,6 +2256,14 @@ button.swiper-pagination-bullet { appearance: none; border-width: medium; border
 a{cursor:pointer}
 @keyframes t9-marquee{from{left:100%;transform:translateX(0)}to{left:0;transform:translateX(-100%)}}
 #pc .absolute.left-full.flex.h-full{animation:t9-marquee 30s linear infinite}
+/* iPhone Safari: keep the mobile header pinned and stop it from re-flowing */
+#m .sticky.top-0{position:fixed;top:0;left:50%;transform:translateX(-50%);width:100%;max-width:428px}
+#m .sticky.top-0 + *{margin-top:65px}
+#m .nav-bg-m .h-\[31px\]{width:123px;flex:none}
+#m .nav-bg-m .h-\[31px\] img{width:123px;height:31px}
+#m .nav-bg-m .flex.items-center.gap-2{flex:none}
+#m .nav-bg-m .login-btn-with-text{flex:none}
+#m .nav-bg-m{background-color:#174a24}
 </style>
 </head>
 <body>
